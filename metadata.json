@@ -1,0 +1,5 @@
+{
+  "name": "Reverse Video Search Engine",
+  "description": "Upload a video to find similar content across the web. The application analyzes a frame from your video, generates a description, and uses that to perform a deep web search, providing you with relevant links.",
+  "requestFramePermissions": []
+}
